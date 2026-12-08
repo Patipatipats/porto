@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio pribadi Fatahillah Akbar — Siswa SMK Assalaam Bandung jurusan RPL, Web & Mobile App Developer serta Graphic Designer." />
+  <title>PORTFOLIO — Fatahillah Akbar | Web &amp; Mobile Developer &amp; Graphic Designer</title>
+
+  <!-- Google Fonts: Sans-serif (Outfit & Plus Jakarta Sans), Serif (Instrument Serif), Mono (JetBrains Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Mrs+Saint+Delafield&family=Outfit:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Shared SVG Gradients (always rendered, 0x0, never display:none) -->
+  <svg aria-hidden="true" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden;">
+    <defs>
+      <linearGradient id="folderGrad1" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#6FE3FF" />
+        <stop offset="45%" stop-color="#08BCE5" />
+        <stop offset="100%" stop-color="#008AB8" />
+      </linearGradient>
+      <linearGradient id="folderTab1" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#38D4FA" />
+        <stop offset="100%" stop-color="#069BC4" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- =========================================================
+       MACOS TOP MENU BAR
+       ========================================================= -->
+  <header class="macos-menubar" id="top-menubar">
+    <nav class="menubar-inner" aria-label="Navigasi utama">
+      <div class="menubar-left">
+        <a href="#hero" class="apple-logo-link" aria-label="Beranda Portfolio">
+          <svg class="apple-logo-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.59.68-1.11 1.79-.97 2.84 1.04.08 2.09-.52 2.73-1.3z"/>
+          </svg>
+        </a>
+        <a href="#hero" class="menubar-item is-active" data-nav="hero"><strong>Portfolio</strong></a>
+        <a href="#about" class="menubar-item" data-nav="about">Design</a>
+        <a href="#projects" class="menubar-item" data-nav="projects">Branding</a>
+        <a href="#illustration" class="menubar-item" data-nav="illustration">Illustration</a>
+      </div>
+      <div class="menubar-right">
+        <span class="menubar-status" id="menubarClock" aria-hidden="true"></span>
+        <span class="menubar-copyright">Copyright &copy; 2026</span>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         A. HOME / HERO SECTION — TYPOGRAPHY PHOTO COLLAGE
+         ========================================================= -->
+    <section class="hero-section" id="hero" aria-label="Hero Portfolio">
+      <!-- Floating Glossy Cyan/Blue Folders (CSS/SVG) -->
+      <div class="hero-folders" aria-hidden="true">
+        <!-- 2 folders top-left -->
+        <button type="button" class="floating-folder folder-tl-back" data-jump="#projects" title="Web &amp; Mobile Projects" tabindex="-1">
+          <svg viewBox="0 0 112 86" class="folder-svg">
+            <path d="M8 10 C8 5 12 2 17 2 L38 2 C42 2 45 4 47 7 L51 11 L101 11 C106 11 110 15 110 20 L110 74 C110 79 106 83 101 83 L11 83 C6 83 2 79 2 74 L2 16 C2 12 5 10 8 10 Z" fill="url(#folderTab1)" />
+            <rect x="4" y="16" width="104" height="6" rx="3" fill="#E9FAFF" opacity="0.85" />
+            <rect x="2" y="19" width="108" height="64" rx="9" fill="url(#folderGrad1)" />
+            <path d="M10 21 L102 21" stroke="rgba(255,255,255,0.65)" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </button>
+
+        <button type="button" class="floating-folder folder-tl-front" data-jump="#about" title="About &amp; CV" tabindex="-1">
+          <svg viewBox="0 0 112 86" class="folder-svg">
+            <path d="M8 10 C8 5 12 2 17 2 L38 2 C42 2 45 4 47 7 L51 11 L101 11 C106 11 110 15 110 20 L110 74 C110 79 106 83 101 83 L11 83 C6 83 2 79 2 74 L2 16 C2 12 5 10 8 10 Z" fill="url(#folderTab1)" />
+            <rect x="4" y="16" width="104" height="6" rx="3" fill="#E9FAFF" opacity="0.85" />
+            <rect x="2" y="19" width="108" height="64" rx="9" fill="url(#folderGrad1)" />
+            <path d="M10 21 L102 21" stroke="rgba(255,255,255,0.65)" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </button>
+
+        <!-- 1 folder top-right -->
+        <button type="button" class="floating-folder folder-tr" data-jump="#illustration" title="Komik Digital &amp; Penghargaan" tabindex="-1">
+          <svg viewBox="0 0 112 86" class="folder-svg">
+            <path d="M8 10 C8 5 12 2 17 2 L38 2 C42 2 45 4 47 7 L51 11 L101 11 C106 11 110 15 110 20 L110 74 C110 79 106 83 101 83 L11 83 C6 83 2 79 2 74 L2 16 C2 12 5 10 8 10 Z" fill="url(#folderTab1)" />
+            <rect x="4" y="16" width="104" height="6" rx="3" fill="#E9FAFF" opacity="0.85" />
+            <rect x="2" y="19" width="108" height="64" rx="9" fill="url(#folderGrad1)" />
+            <path d="M10 21 L102 21" stroke="rgba(255,255,255,0.65)" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </button>
+
+        <!-- 1 folder bottom-left (with subtle macOS icon tray) -->
+        <button type="button" class="floating-folder folder-bl" data-jump="#about" title="Folder Profil" tabindex="-1">
+          <div class="folder-tray">
+            <svg viewBox="0 0 112 86" class="folder-svg">
+              <path d="M8 10 C8 5 12 2 17 2 L38 2 C42 2 45 4 47 7 L51 11 L101 11 C106 11 110 15 110 20 L110 74 C110 79 106 83 101 83 L11 83 C6 83 2 79 2 74 L2 16 C2 12 5 10 8 10 Z" fill="url(#folderTab1)" />
+              <rect x="4" y="16" width="104" height="6" rx="3" fill="#E9FAFF" opacity="0.85" />
+              <rect x="2" y="19" width="108" height="64" rx="9" fill="url(#folderGrad1)" />
+              <path d="M10 21 L102 21" stroke="rgba(255,255,255,0.65)" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+          </div>
+        </button>
+
+        <!-- 2 folders bottom-right -->
+        <button type="button" class="floating-folder folder-br-back" data-jump="#projects" title="Arsip Karya" tabindex="-1">
+          <svg viewBox="0 0 112 86" class="folder-svg">
+            <path d="M8 10 C8 5 12 2 17 2 L38 2 C42 2 45 4 47 7 L51 11 L101 11 C106 11 110 15 110 20 L110 74 C110 79 106 83 101 83 L11 83 C6 83 2 79 2 74 L2 16 C2 12 5 10 8 10 Z" fill="url(#folderTab1)" />
+            <rect x="4" y="16" width="104" height="6" rx="3" fill="#E9FAFF" opacity="0.85" />
+            <rect x="2" y="19" width="108" height="64" rx="9" fill="url(#folderGrad1)" />
+            <path d="M10 21 L102 21" stroke="rgba(255,255,255,0.65)" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </button>
+
+        <button type="button" class="floating-folder folder-br-front" data-jump="#contact" title="Kontak" tabindex="-1">
+          <svg viewBox="0 0 112 86" class="folder-svg">
+            <path d="M8 10 C8 5 12 2 17 2 L38 2 C42 2 45 4 47 7 L51 11 L101 11 C106 11 110 15 110 20 L110 74 C110 79 106 83 101 83 L11 83 C6 83 2 79 2 74 L2 16 C2 12 5 10 8 10 Z" fill="url(#folderTab1)" />
+            <rect x="4" y="16" width="104" height="6" rx="3" fill="#E9FAFF" opacity="0.85" />
+            <rect x="2" y="19" width="108" height="64" rx="9" fill="url(#folderGrad1)" />
+            <path d="M10 21 L102 21" stroke="rgba(255,255,255,0.65)" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Centerpiece: Big Typography PORTFOLIO + 3 Face Photos replacing O -->
+      <div class="hero-center">
+        <h1 class="portfolio-wordmark" aria-label="PORTFOLIO">
+          <span class="hero-letter" aria-hidden="true">P</span>
+
+          <!-- O #1: Face Photo with Blue Graphic Design Selection Box + Resize Handles -->
+          <span class="hero-o hero-o-1 is-selected" role="button" tabindex="0" aria-label="Foto wajah Fatahillah Akbar pada huruf O pertama" data-o-index="1">
+            <span class="hero-o-frame">
+              <img src="assets/images/ipatburik.png " alt="Fatahillah Akbar" class="hero-face-img" />
+            </span>
+            <span class="selection-box" aria-hidden="true">
+              <span class="handle handle-tl"></span>
+              <span class="handle handle-tm"></span>
+              <span class="handle handle-tr"></span>
+              <span class="handle handle-mr"></span>
+              <span class="handle handle-br"></span>
+              <span class="handle handle-bm"></span>
+              <span class="handle handle-bl"></span>
+              <span class="handle handle-ml"></span>
+            </span>
+          </span>
+
+          <span class="hero-letter" aria-hidden="true">R</span>
+          <span class="hero-letter" aria-hidden="true">T</span>
+          <span class="hero-letter" aria-hidden="true">F</span>
+
+          <!-- O #2: Face Photo -->
+          <span class="hero-o hero-o-2" role="button" tabindex="0" aria-label="Foto wajah Fatahillah Akbar pada huruf O kedua" data-o-index="2">
+            <span class="hero-o-frame">
+              <img src="assets/images/ipatkacamata.png" alt="Fatahillah Akbar" class="hero-face-img" />
+            </span>
+            <span class="selection-box" aria-hidden="true">
+              <span class="handle handle-tl"></span>
+              <span class="handle handle-tm"></span>
+              <span class="handle handle-tr"></span>
+              <span class="handle handle-mr"></span>
+              <span class="handle handle-br"></span>
+              <span class="handle handle-bm"></span>
+              <span class="handle handle-bl"></span>
+              <span class="handle handle-ml"></span>
+            </span>
+          </span>
+
+          <span class="hero-letter" aria-hidden="true">L</span>
+          <span class="hero-letter" aria-hidden="true">I</span>
+
+          <!-- O #3: Face Photo -->
+          <span class="hero-o hero-o-3" role="button" tabindex="0" aria-label="Foto wajah Fatahillah Akbar pada huruf O ketiga" data-o-index="3">
+            <span class="hero-o-frame">
+              <img src="assets/images/ipatjokers.png" alt="Fatahillah Akbar" class="hero-face-img" />
+            </span>
+            <span class="selection-box" aria-hidden="true">
+              <span class="handle handle-tl"></span>
+              <span class="handle handle-tm"></span>
+              <span class="handle handle-tr"></span>
+              <span class="handle handle-mr"></span>
+              <span class="handle handle-br"></span>
+              <span class="handle handle-bm"></span>
+              <span class="handle handle-bl"></span>
+              <span class="handle handle-ml"></span>
+            </span>
+          </span>
+        </h1>
+
+        <!-- Subtitle directly beneath PORTFOLIO -->
+        <p class="hero-subtitle">
+          WEB &amp; MOBILE APP<br />
+          DEVELOPER — GRAPHIC DESIGNER
+        </p>
+
+        <!-- Owner Identity with Blue Selection Highlight -->
+        <div class="hero-byline">
+          <span class="byline-prefix">by</span>
+          <a href="#about" class="byline-name-selected" title="Lihat profil Fatahillah Akbar">
+            <span class="sel-pin sel-pin-start" aria-hidden="true"></span>
+            Fatahillah Akbar
+            <span class="sel-pin sel-pin-end" aria-hidden="true"></span>
+          </a>
+          <svg class="cursor-pointer-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 3l13 9.5-5.8 1.3-2.9 5.2L5 3z" fill="#151515" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Bottom macOS Dock -->
+      <nav class="macos-dock" aria-label="Dock aplikasi kreatif">
+        <a href="#about" class="dock-item" data-tool="Finder" data-desc="Profil, Pendidikan &amp; Pengalaman CV">
+          <span class="dock-tooltip">Finder · Profil</span>
+          <span class="dock-icon dock-finder">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <defs>
+                <linearGradient id="finderLeft" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#5AC8FA"/>
+                  <stop offset="100%" stop-color="#1E88E5"/>
+                </linearGradient>
+                <linearGradient id="finderRight" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#F7FAFC"/>
+                  <stop offset="100%" stop-color="#DCE6F2"/>
+                </linearGradient>
+              </defs>
+              <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#finderRight)" />
+              <path d="M4 18 C4 10.3 10.3 4 18 4 L33 4 C29 19 29 45 33 60 L18 60 C10.3 60 4 53.7 4 46 Z" fill="url(#finderLeft)" />
+              <path d="M33 4 C29 19 29 45 33 60" stroke="#102E42" stroke-width="2" fill="none" opacity="0.22"/>
+              <rect x="20" y="21" width="3.5" height="8" rx="1.7" fill="#102E42"/>
+              <rect x="40.5" y="21" width="3.5" height="8" rx="1.7" fill="#102E42"/>
+              <path d="M18 40 C24 47 40 47 46 40" stroke="#102E42" stroke-width="3" stroke-linecap="round" fill="none"/>
+            </svg>
+          </span>
+          <span class="dock-dot"></span>
+        </a>
+
+        <button type="button" class="dock-item" data-tool="Canva" data-desc="Desain Grafis, Konten Visual &amp; Poster" data-jump="#projects">
+          <span class="dock-tooltip">Canva</span>
+          <span class="dock-icon dock-canva">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <defs>
+                <linearGradient id="canvaGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#00C4CC"/>
+                  <stop offset="55%" stop-color="#3E6AE1"/>
+                  <stop offset="100%" stop-color="#7D2AE8"/>
+                </linearGradient>
+              </defs>
+              <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#canvaGrad)" />
+              <text x="32" y="39" text-anchor="middle" fill="#FFFFFF" font-family="Instrument Serif, Georgia, serif" font-style="italic" font-size="19" font-weight="700">Canva</text>
+            </svg>
+          </span>
+        </button>
+
+        <button type="button" class="dock-item" data-tool="CapCut" data-desc="Video Editing &amp; Motion Showcase" data-jump="#projects">
+          <span class="dock-tooltip">CapCut</span>
+          <span class="dock-icon dock-capcut">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <rect x="4" y="4" width="56" height="56" rx="14" fill="#141619" />
+              <path d="M18 22 L42 36 L46 33 L46 41 L42 38 L18 24 Z" fill="#FFFFFF" opacity="0.25"/>
+              <path d="M18 21 L44 37 M18 43 L44 27" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+              <rect x="16" y="18" width="22" height="28" rx="4" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+            </svg>
+          </span>
+        </button>
+
+        <button type="button" class="dock-item" data-tool="Figma" data-desc="UI/UX Wireframing &amp; Interactive Prototyping" data-jump="#projects">
+          <span class="dock-tooltip">Figma</span>
+          <span class="dock-icon dock-figma">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <rect x="4" y="4" width="56" height="56" rx="14" fill="#1E1E1E" />
+              <g transform="translate(19,12)">
+                <path d="M6.5 0 H13 V13 H6.5 A6.5 6.5 0 0 1 6.5 0 Z" fill="#F24E1E"/>
+                <path d="M13 0 H19.5 A6.5 6.5 0 0 1 19.5 13 H13 V0 Z" fill="#FF7262"/>
+                <path d="M6.5 13 H13 V26 H6.5 A6.5 6.5 0 0 1 6.5 13 Z" fill="#A259FF"/>
+                <circle cx="19.5" cy="19.5" r="6.5" fill="#1ABCFE"/>
+                <path d="M6.5 26 H13 V32.5 A6.5 6.5 0 1 1 6.5 26 Z" fill="#0ACF83"/>
+              </g>
+            </svg>
+          </span>
+        </button>
+
+        <button type="button" class="dock-item" data-tool="Photoshop" data-desc="Photo Retouching, Compositing &amp; Poster" data-jump="#illustration">
+          <span class="dock-tooltip">Photoshop</span>
+          <span class="dock-icon dock-ps">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <rect x="4" y="4" width="56" height="56" rx="14" fill="#001E36" />
+              <rect x="6" y="6" width="52" height="52" rx="12" fill="none" stroke="#31A8FF" stroke-width="1.5" opacity="0.45"/>
+              <text x="32" y="41" text-anchor="middle" fill="#31A8FF" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="25">Ps</text>
+            </svg>
+          </span>
+        </button>
+
+        <button type="button" class="dock-item" data-tool="Illustrator" data-desc="Vector Art, Komik Digital &amp; Branding" data-jump="#illustration">
+          <span class="dock-tooltip">Illustrator</span>
+          <span class="dock-icon dock-ai">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <rect x="4" y="4" width="56" height="56" rx="14" fill="#330000" />
+              <rect x="6" y="6" width="52" height="52" rx="12" fill="none" stroke="#FF9A00" stroke-width="1.5" opacity="0.45"/>
+              <text x="32" y="41" text-anchor="middle" fill="#FF9A00" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="25">Ai</text>
+            </svg>
+          </span>
+        </button>
+      </nav>
+    </section>
+
+    <!-- =========================================================
+         B. ABOUT ME — SCRAPBOOK MACOS COLLAGE DESIGN
+         ========================================================= -->
+    <section class="about-section" id="about" aria-labelledby="aboutTitle">
+      <!-- Cropped Cursive Handwriting Title at Top-Left -->
+      <h2 class="about-script-title" id="aboutTitle">About me</h2>
+
+      <div class="about-poster-canvas">
+        <!-- LEFT COLUMN: Stacked Polaroids + Cyan Contact Folder -->
+        <div class="about-left-collage reveal">
+          <div class="polaroid-stack">
+            <!-- Layer 3 (backmost optional Polaroid layer) -->
+            <figure class="polaroid-card polaroid-layer-3" aria-hidden="true">
+              <div class="polaroid-photo polaroid-photo-tint">
+                <img src="assets/images/ipat.png" alt="" />
+              </div>
+            </figure>
+
+            <!-- Layer 2 (right tilted monochrome Polaroid) -->
+            <figure class="polaroid-card polaroid-back">
+              <div class="polaroid-photo polaroid-photo-mono">
+                <img src="assets/images/ipatsoftware.jpeg" alt="Potret monokrom Fatahillah Akbar" />
+              </div>
+            </figure>
+
+            <!-- Layer 1 (front tilted main Polaroid with silver paperclip) -->
+            <figure class="polaroid-card polaroid-front">
+              <svg class="paperclip-svg" viewBox="0 0 42 96" aria-hidden="true">
+                <path d="M13 19 L13 72 C13 83 30 83 30 72 L30 16 C30 5 10 5 10 16 L10 61 C10 68 21 68 21 61 L21 22" fill="none" stroke="#7E8893" stroke-width="4" stroke-linecap="round"/>
+                <path d="M13 19 L13 72 C13 83 30 83 30 72 L30 16 C30 5 10 5 10 16 L10 61 C10 68 21 68 21 61 L21 22" fill="none" stroke="#EDF2F7" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              <div class="polaroid-photo">
+                <img src="assets/images/ipat.png" alt="Fatahillah Akbar" />
+              </div>
+              <figcaption class="polaroid-caption">Fatahillah Akbar</figcaption>
+            </figure>
+          </div>
+
+          <!-- Cyan Contact Folder Pocket in Front of Polaroids -->
+          <div class="contact-folder-card">
+            <div class="contact-folder-backplate" aria-hidden="true"></div>
+            <div class="contact-folder-body">
+              <div class="contact-folder-top">
+                <div class="contact-info-block">
+                  <h3 class="contact-folder-title">CONTACT</h3>
+                  <div class="contact-divider-line" aria-hidden="true"></div>
+                  <ul class="contact-folder-list">
+                    <li>
+                      <a href="tel:082295721271" class="contact-item-link" data-copy="0822-9572-1271" title="Klik untuk menyalin nomor">
+                        <span class="c-icon" aria-hidden="true">
+                          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4.5C3 3.7 3.7 3 4.5 3h2.2c.6 0 1.1.4 1.3 1l.6 2.1c.1.5 0 1-.4 1.4l-1 1a11 11 0 0 0 4.3 4.3l1-1c.4-.4.9-.5 1.4-.4l2.1.6c.6.2 1 .7 1 1.3v2.2c0 .8-.7 1.5-1.5 1.5A12.5 12.5 0 0 1 3 4.5Z"/></svg>
+                        </span>
+                        <span>0822-9572-1271</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="mailto:ifatfatahillah3@gmail.com" class="contact-item-link" data-copy="ifatfatahillah3@gmail.com" title="Klik untuk mengirim email">
+                        <span class="c-icon" aria-hidden="true">
+                          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="4.5" width="15" height="11" rx="2"/><path d="m3.5 5.5 6.5 5 6.5-5"/></svg>
+                        </span>
+                        <span>ifatfatahillah3@gmail.com</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#contact" class="contact-item-link" title="LinkedIn tersedia via CV / Kontak">
+                        <span class="c-icon" aria-hidden="true">
+                          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="14" height="14" rx="2.5"/><path d="M6.8 9v4.5M6.8 6.5v.2M10 13.5V9m0 1.5a2 2 0 0 1 3.5 1.3v1.7"/></svg>
+                        </span>
+                        <span>LinkedIn · Hubungi via Email/CV</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="#contact" class="contact-item-link" title="Instagram tersedia via Kontak">
+                        <span class="c-icon" aria-hidden="true">
+                          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="14" height="14" rx="4"/><circle cx="10" cy="10" r="3.2"/><circle cx="14.2" cy="5.8" r="0.8" fill="currentColor"/></svg>
+                        </span>
+                        <span>Instagram · Tersedia via Kontak</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+
+                <!-- Black & White Sticker-Style Illustrated Avatar -->
+                <div class="avatar-sticker-bw" title="Fatahillah Akbar — Sticker Illustration">
+                  <svg viewBox="0 0 90 90" aria-hidden="true">
+                    <!-- White Die-Cut Sticker Outline -->
+                    <circle cx="45" cy="45" r="41" fill="#FFFFFF"/>
+                    <circle cx="45" cy="45" r="36" fill="#FFFFFF" stroke="#111111" stroke-width="2.6"/>
+                    <!-- Hair Back & Top -->
+                    <path d="M21 44 C19 25 32 14 45 14 C58 14 71 25 69 44 C66 34 59 29 45 29 C31 29 24 34 21 44 Z" fill="#111111"/>
+                    <!-- Face -->
+                    <path d="M26 42 C26 57 34 65 45 65 C56 65 64 57 64 42 C64 31 56 26 45 26 C34 26 26 31 26 42 Z" fill="#FFFFFF" stroke="#111111" stroke-width="2.4"/>
+                    <!-- Swept Bangs -->
+                    <path d="M24 39 C27 25 40 21 51 23 C60 25 66 31 66 40 C60 33 52 33 46 36 C40 32 31 33 24 39 Z" fill="#111111"/>
+                    <!-- Expressive Eyes & Brows -->
+                    <path d="M32 41 Q36 39 40 41" fill="none" stroke="#111111" stroke-width="2.1" stroke-linecap="round"/>
+                    <path d="M50 41 Q54 39 58 41" fill="none" stroke="#111111" stroke-width="2.1" stroke-linecap="round"/>
+                    <circle cx="36" cy="46" r="2.2" fill="#111111"/>
+                    <circle cx="54" cy="46" r="2.2" fill="#111111"/>
+                    <!-- Nose & Smile -->
+                    <path d="M45 46 L44 51 L47 52" fill="none" stroke="#111111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M39 56 Q45 60 51 56" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round"/>
+                    <!-- Collar Hint -->
+                    <path d="M27 68 C32 63 58 63 63 68" fill="none" stroke="#111111" stroke-width="2.4" stroke-linecap="round"/>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="contact-divider-line bottom" aria-hidden="true"></div>
+
+              <!-- Capsule Skill Tags -->
+              <div class="folder-pill-tags" aria-label="Keahlian utama">
+                <span class="pill-tag">Web Development</span>
+                <span class="pill-tag">Mobile Development</span>
+                <span class="pill-tag">Graphic Design</span>
+                <span class="pill-tag">Laravel</span>
+                <span class="pill-tag">Flutter</span>
+                <span class="pill-tag">UI/UX Design</span>
+                <span class="pill-tag">Creative Design</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN: Floating macOS Windows + Glossy Blue Folders + TOOLS Dropdown + Halftone Portrait -->
+        <div class="about-right-collage">
+          <!-- Experience Window (Top-Right) -->
+          <div class="scrap-window-wrap exp-window-wrap reveal">
+            <!-- Glossy Blue Folder Behind Experience Window -->
+            <div class="scrap-blue-folder scrap-folder-exp" aria-hidden="true">
+              <svg viewBox="0 0 140 108" class="folder-svg">
+                <path d="M10 12 C10 6 15 2 21 2 L48 2 C53 2 56 5 59 9 L64 14 L126 14 C132 14 137 19 137 25 L137 93 C137 99 132 104 126 104 L14 104 C8 104 3 99 3 93 L3 20 C3 15 6 12 10 12 Z" fill="url(#folderTab1)" />
+                <rect x="6" y="20" width="128" height="7" rx="3.5" fill="#E9FAFF" opacity="0.9" />
+                <rect x="3" y="24" width="134" height="80" rx="11" fill="url(#folderGrad1)" />
+                <path d="M12 27 L128 27" stroke="rgba(255,255,255,0.75)" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+
+            <article class="macos-window scrap-window">
+              <div class="window-titlebar">
+                <div class="traffic-lights" aria-hidden="true">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+              </div>
+              <div class="window-body scrap-window-body">
+                <h3 class="scrap-window-heading">EXPERIENCE</h3>
+                <ul class="scrap-exp-list">
+                  <li>
+                    <div class="scrap-exp-head">
+                      <strong>PKL Internal — SMK Assalaam Bandung</strong>
+                      <span>2025–2026</span>
+                    </div>
+                    <p class="scrap-exp-role">Fullstack Developer</p>
+                    <ul class="scrap-sub-bullets">
+                      <li>Mengembangkan aplikasi web E-Commerce.</li>
+                      <li>Mengintegrasikan manajemen produk dan keranjang belanja.</li>
+                      <li>Mengembangkan sistem pembayaran.</li>
+                      <li>Mengoptimalkan database dan tampilan responsif.</li>
+                    </ul>
+                  </li>
+                  <li>
+                    <div class="scrap-exp-head">
+                      <strong>Universitas Langlangbuana</strong>
+                      <span>2026 (3 Bulan)</span>
+                    </div>
+                    <p class="scrap-exp-role">Fullstack Developer (PKL)</p>
+                    <ul class="scrap-sub-bullets">
+                      <li>Mengembangkan fitur aplikasi web.</li>
+                      <li>Mengelola frontend dan backend.</li>
+                      <li>Mengelola basis data.</li>
+                      <li>Bekerja sama dengan tim dalam penyelesaian kendala teknis.</li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <!-- Education Window (Middle-Right, slightly wider & staggered) -->
+          <div class="scrap-window-wrap edu-window-wrap reveal">
+            <!-- Glossy Blue Folder Behind Education Window -->
+            <div class="scrap-blue-folder scrap-folder-edu" aria-hidden="true">
+              <svg viewBox="0 0 140 108" class="folder-svg">
+                <path d="M10 12 C10 6 15 2 21 2 L48 2 C53 2 56 5 59 9 L64 14 L126 14 C132 14 137 19 137 25 L137 93 C137 99 132 104 126 104 L14 104 C8 104 3 99 3 93 L3 20 C3 15 6 12 10 12 Z" fill="url(#folderTab1)" />
+                <rect x="6" y="20" width="128" height="7" rx="3.5" fill="#E9FAFF" opacity="0.9" />
+                <rect x="3" y="24" width="134" height="80" rx="11" fill="url(#folderGrad1)" />
+                <path d="M12 27 L128 27" stroke="rgba(255,255,255,0.75)" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+
+            <article class="macos-window scrap-window">
+              <div class="window-titlebar">
+                <div class="traffic-lights" aria-hidden="true">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+              </div>
+              <div class="window-body scrap-window-body">
+                <h3 class="scrap-window-heading">EDUCATION</h3>
+                <div class="scrap-edu-item">
+                  <div class="scrap-exp-head">
+                    <strong>SMK ASSALAAM BANDUNG</strong>
+                    <span>2024–2027</span>
+                  </div>
+                  <p class="scrap-edu-sub">Rekayasa Perangkat Lunak (RPL).</p>
+                </div>
+                <div class="scrap-edu-divider" aria-hidden="true"></div>
+                <div class="scrap-edu-item">
+                  <div class="scrap-exp-head">
+                    <strong>MTs NURUL IMAN BANDUNG</strong>
+                    <span>2021–2024</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Bottom-Right Cluster: TOOLS Dropdown + Quote + Halftone Portrait -->
+          <div class="scrap-bottom-cluster reveal">
+            <!-- Open macOS Desktop Context Menu: TOOLS -->
+            <div class="macos-context-menu tools-dropdown-menu" role="region" aria-label="Tools dan Keahlian">
+              <div class="context-header tools-dropdown-header">
+                <span>TOOLS</span>
+                <svg class="menu-cursor-arrow" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 3l13 9.5-5.8 1.3-2.9 5.2L5 3z" fill="#111111" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <ul class="context-list" id="toolsMenu">
+                <li><button type="button" class="context-item is-selected" data-skill="HTML &amp; CSS — Struktur Semantik &amp; Layout Responsif">HTML &amp; CSS</button></li>
+                <li><button type="button" class="context-item" data-skill="JavaScript — Interaktivitas Frontend &amp; Logika UI">JavaScript</button></li>
+                <li><button type="button" class="context-item" data-skill="PHP — Pemrograman Backend Web Dinamis">PHP</button></li>
+                <li><button type="button" class="context-item" data-skill="Laravel — Fullstack Web Framework &amp; E-Commerce">Laravel</button></li>
+                <li><button type="button" class="context-item" data-skill="MySQL Database — Perancangan &amp; Optimasi Basis Data">MySQL Database</button></li>
+                <li><button type="button" class="context-item" data-skill="Flutter &amp; Dart — Aplikasi Mobile Cross-Platform">Flutter &amp; Dart</button></li>
+                <li><button type="button" class="context-item" data-skill="Figma — Desain Antarmuka &amp; Prototyping UI/UX">Figma</button></li>
+                <li><button type="button" class="context-item" data-skill="Affinity — Desain Grafis, Vektor &amp; Tata Letak">Affinity</button></li>
+                <li><button type="button" class="context-item" data-skill="Ibis Paint X — Ilustrasi &amp; Komik Digital FLS3N">Ibis Paint X</button></li>
+              </ul>
+              <div class="context-tags-row" aria-hidden="true">
+                <span class="tag-dot t-red"></span>
+                <span class="tag-dot t-orange"></span>
+                <span class="tag-dot t-yellow"></span>
+                <span class="tag-dot t-green"></span>
+                <span class="tag-dot t-blue"></span>
+                <span class="tag-dot t-gray"></span>
+                <span class="tag-dot t-navy"></span>
+              </div>
+              <div class="context-footer-info" id="toolInfoBox">
+                <span>HTML &amp; CSS — Struktur Semantik &amp; Layout Responsif</span>
+              </div>
+            </div>
+
+            <!-- Typewriter Quote + Halftone B&W Silhouette -->
+            <div class="scrap-quote-halftone">
+              <p class="mono-quote scrap-mono-quote">
+                &ldquo;You don't have to be great to start, but you have to start to be great.&rdquo;
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Decorative B&W Cutout Photo (Bottom-Right Bleed, No Box Background) -->
+      <div class="halftone-portrait-corner" aria-hidden="true">
+        <img src="assets/images/ipatsa.png" alt="Fatahillah Akbar" class="corner-photo-cutout" />
+      </div>
+    </section>
+
+    <!-- =========================================================
+         C. PROJECTS & BRANDING SHOWCASE
+         ========================================================= -->
+    <section class="projects-section" id="projects" aria-labelledby="projectsTitle">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-eyebrow">Selected Works &amp; Case Studies</span>
+            <h2 class="section-title" id="projectsTitle">Branding &amp; Engineering</h2>
+          </div>
+          <div class="finder-filter-bar" role="tablist" aria-label="Filter proyek">
+            <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">All Works</button>
+            <button type="button" class="filter-pill" data-filter="web" role="tab" aria-selected="false">Web &amp; Fullstack</button>
+            <button type="button" class="filter-pill" data-filter="mobile" role="tab" aria-selected="false">Mobile App</button>
+            <button type="button" class="filter-pill" data-filter="design" role="tab" aria-selected="false">Design &amp; Comic</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1 -->
+          <article class="project-window reveal" data-category="web" data-project-id="ecommerce">
+            <div class="window-titlebar">
+              <div class="traffic-lights" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="window-label">ecommerce-app.php</span>
+            </div>
+            <div class="project-preview preview-navy">
+              <div class="preview-ui-mock">
+                <div class="mock-nav"><span>Assalaam Store</span><span>Cart (3)</span></div>
+                <div class="mock-cards">
+                  <div class="mock-box"></div>
+                  <div class="mock-box accent"></div>
+                  <div class="mock-box"></div>
+                </div>
+                <div class="mock-bar">Payment Gateway Integrated ✓</div>
+              </div>
+              <span class="project-year-badge">2025 – 2026</span>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Web Fullstack · PKL Internal</span>
+              <h3 class="project-title">Interactive E-Commerce Web App</h3>
+              <p class="project-summary">Aplikasi web e-commerce lengkap dari manajemen produk, keranjang belanja, hingga sistem pembayaran Payment Gateway dan database teroptimasi.</p>
+              <div class="project-stack">
+                <span>Laravel</span><span>PHP</span><span>MySQL</span><span>HTML/CSS</span>
+              </div>
+              <button type="button" class="project-open-btn" data-open-project="ecommerce">Buka Detail Window &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-window reveal" data-category="web" data-project-id="unla">
+            <div class="window-titlebar">
+              <div class="traffic-lights" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="window-label">unla-portal.blade.php</span>
+            </div>
+            <div class="project-preview preview-cyan">
+              <div class="preview-ui-mock light">
+                <div class="mock-nav"><span>Universitas Langlangbuana</span><span>PKL 3 Bulan</span></div>
+                <div class="mock-lines">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mock-bar dark">Responsive Frontend + Backend API</div>
+              </div>
+              <span class="project-year-badge">2026</span>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Web Fullstack · PKL Industri</span>
+              <h3 class="project-title">Fullstack Web System — UNLA</h3>
+              <p class="project-summary">Pengembangan fitur fullstack, antarmuka pengguna responsif, pengelolaan logika backend &amp; basis data, serta pemeliharaan sistem bersama tim.</p>
+              <div class="project-stack">
+                <span>Laravel</span><span>PHP</span><span>MySQL</span><span>JS</span>
+              </div>
+              <button type="button" class="project-open-btn" data-open-project="unla">Buka Detail Window &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-window reveal" data-category="mobile" data-project-id="flutter">
+            <div class="window-titlebar">
+              <div class="traffic-lights" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="window-label">main.dart</span>
+            </div>
+            <div class="project-preview preview-soft">
+              <div class="phone-mock">
+                <div class="phone-notch"></div>
+                <div class="phone-screen">
+                  <div class="phone-header">Flutter UI</div>
+                  <div class="phone-card"></div>
+                  <div class="phone-card sm"></div>
+                </div>
+              </div>
+              <span class="project-year-badge">Mobile</span>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Mobile App Development</span>
+              <h3 class="project-title">Cross-Platform Mobile Apps</h3>
+              <p class="project-summary">Perancangan antarmuka dan fungsionalitas aplikasi mobile yang intuitif dan responsif menggunakan Flutter &amp; Dart dengan desain sistem dari Figma.</p>
+              <div class="project-stack">
+                <span>Flutter</span><span>Dart</span><span>Figma</span>
+              </div>
+              <button type="button" class="project-open-btn" data-open-project="flutter">Buka Detail Window &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-window reveal" data-category="design" data-project-id="komik">
+            <div class="window-titlebar">
+              <div class="traffic-lights" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="window-label">fls3n-komik.ipx</span>
+            </div>
+            <div class="project-preview preview-comic-photo">
+              <div class="comic-preview-strip">
+                <img src="assets/images/komik/gema-aksara-cover.jpg" alt="Cover Komik Gema Aksara" />
+                <img src="assets/images/komik/komik-panel-1.jpg" alt="Panel Komik Gema Aksara" />
+                <img src="assets/images/komik/fls3n-juara-2.jpg" alt="Juara 2 FLS3N Komik Digital Jawa Barat" />
+              </div>
+              <span class="project-year-badge">Juara 1 &amp; 2</span>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Digital Comic &amp; Illustration</span>
+              <h3 class="project-title">Gema Aksara — FLS3N Komik Digital</h3>
+              <p class="project-summary">Karya komik digital &ldquo;Gema Aksara&rdquo; peraih Juara 1 Tingkat Kabupaten Bandung (April 2026) dan Juara 2 Tingkat Provinsi Jawa Barat (Juli 2026).</p>
+              <div class="project-stack">
+                <span>Ibis Paint X</span><span>Affinity</span><span>Storytelling</span>
+              </div>
+              <button type="button" class="project-open-btn" data-open-project="komik">Buka Detail Window &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-window reveal" data-category="design" data-project-id="branding">
+            <div class="window-titlebar">
+              <div class="traffic-lights" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="window-label">visual-brand.afdesign</span>
+            </div>
+            <div class="project-preview preview-cyan">
+              <div class="brand-grid-mock">
+                <div class="brand-swatch s1">#153B52</div>
+                <div class="brand-swatch s2">#08BCE5</div>
+                <div class="brand-type">Aa</div>
+              </div>
+              <span class="project-year-badge">Branding</span>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Graphic Design &amp; Branding</span>
+              <h3 class="project-title">Visual Identity &amp; Poster Series</h3>
+              <p class="project-summary">Eksplorasi tata letak editorial, poster kreatif, dan identitas visual modern yang memadukan tipografi tegas dengan komposisi warna berkarakter.</p>
+              <div class="project-stack">
+                <span>Affinity</span><span>Figma</span><span>Photoshop</span><span>Canva</span>
+              </div>
+              <button type="button" class="project-open-btn" data-open-project="branding">Buka Detail Window &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-window reveal" data-category="web" data-project-id="science">
+            <div class="window-titlebar">
+              <div class="traffic-lights" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="window-label">optimization.model</span>
+            </div>
+            <div class="project-preview preview-soft">
+              <div class="algo-mock">
+                <code>f(x) = min Σ(cost_i)</code>
+                <span>Applied Math &amp; Logic</span>
+              </div>
+              <span class="project-year-badge">Sep 2026</span>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Algorithms &amp; Applied Math</span>
+              <h3 class="project-title">Kompetisi Sains Ruang Guru</h3>
+              <p class="project-summary">Pemodelan data dan perancangan algoritma optimasi untuk tantangan matematika terapan menggunakan prinsip rekayasa perangkat lunak.</p>
+              <div class="project-stack">
+                <span>Modeling</span><span>Algorithms</span><span>Problem Solving</span>
+              </div>
+              <button type="button" class="project-open-btn" data-open-project="science">Buka Detail Window &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         D. ILLUSTRATION & ACHIEVEMENTS SHOWCASE
+         ========================================================= -->
+    <section class="awards-section" id="illustration" aria-labelledby="awardsTitle">
+      <div class="container">
+        <div class="awards-layout">
+          <div class="awards-intro reveal">
+            <span class="section-eyebrow">Illustration &amp; Recognition</span>
+            <h2 class="section-title" id="awardsTitle">Penghargaan &amp; Karya Visual</h2>
+            <p class="awards-lead">
+              Menggabungkan ketelitian rekayasa perangkat lunak dengan ekspresi visual komik digital. Ketekunan dalam menggambar dan bermusik membentuk disiplin kreatif dalam setiap karya.
+            </p>
+            <div class="awards-highlight-box">
+              <div class="award-stat">
+                <strong>2&times;</strong>
+                <span>Podium FLS3N 2026</span>
+              </div>
+              <div class="award-stat">
+                <strong>3 Bln</strong>
+                <span>PKL Fullstack UNLA</span>
+              </div>
+              <div class="award-stat">
+                <strong>10+</strong>
+                <span>Tech &amp; Design Tools</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="awards-cards reveal">
+            <div class="macos-window award-card">
+              <div class="window-titlebar">
+                <div class="traffic-lights" aria-hidden="true">
+                  <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+                </div>
+                <span class="window-label">fls3n-provinsi.award</span>
+              </div>
+              <div class="award-body">
+                <div class="award-medal medal-silver">02</div>
+                <div>
+                  <span class="award-date">Juli 2026 · Tingkat Provinsi Jawa Barat</span>
+                  <h3>FLS3N — Juara 2 Komik Digital</h3>
+                  <p>Meraih posisi runner-up tingkat Provinsi Jawa Barat melalui storytelling visual, ilustrasi karakter, dan komposisi panel digital.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="macos-window award-card">
+              <div class="window-titlebar">
+                <div class="traffic-lights" aria-hidden="true">
+                  <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+                </div>
+                <span class="window-label">fls3n-kabupaten.award</span>
+              </div>
+              <div class="award-body">
+                <div class="award-medal medal-gold">01</div>
+                <div>
+                  <span class="award-date">April 2026 · Tingkat Kabupaten Bandung</span>
+                  <h3>FLS3N — Juara 1 Komik Digital</h3>
+                  <p>Terpilih sebagai juara pertama komik digital tingkat Kabupaten Bandung dan melaju mewakili daerah ke tingkat provinsi.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- macOS Gallery Window: Gema Aksara & FLS3N Digital Comic Showcase -->
+        <div class="macos-window comic-gallery-window reveal">
+          <div class="window-titlebar">
+            <div class="traffic-lights" aria-hidden="true">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <span class="window-label">Gema Aksara — Gallery (5 items)</span>
+          </div>
+
+          <div class="comic-gallery-grid" id="comicGalleryGrid">
+            <button type="button" class="comic-gallery-card is-featured" data-lightbox-index="0">
+              <img src="assets/images/komik/gema-aksara-cover.jpg" alt="Cover Komik Digital Gema Aksara" loading="lazy" />
+              <span class="comic-card-caption">
+                <strong>Cover &ldquo;Gema Aksara&rdquo;</strong>
+                <span>Poster &amp; Sampul Utama Komik</span>
+              </span>
+            </button>
+
+            <button type="button" class="comic-gallery-card" data-lightbox-index="1">
+              <img src="assets/images/komik/komik-panel-1.jpg" alt="Halaman Komik Tjangkurileung" loading="lazy" />
+              <span class="comic-card-caption">
+                <strong>Panel Cerita — Tjangkurileung</strong>
+                <span>Eksplorasi Ekspresi &amp; Sound Effect</span>
+              </span>
+            </button>
+
+            <button type="button" class="comic-gallery-card" data-lightbox-index="2">
+              <img src="assets/images/komik/komik-panel-2.jpg" alt="Halaman Komik Adegan Tari Laras" loading="lazy" />
+              <span class="comic-card-caption">
+                <strong>Panel Cerita — Adegan Laras</strong>
+                <span>Pencahayaan Dramatis &amp; Gerak Tari</span>
+              </span>
+            </button>
+
+            <button type="button" class="comic-gallery-card" data-lightbox-index="3">
+              <img src="assets/images/komik/karakter-sheet.jpg" alt="Desain Karakter Gema Aksara dengan Elang" loading="lazy" />
+              <span class="comic-card-caption">
+                <strong>Character Design Sheet</strong>
+                <span>Konsep Kostum Mega Mendung &amp; Elang</span>
+              </span>
+            </button>
+
+            <button type="button" class="comic-gallery-card" data-lightbox-index="4">
+              <img src="assets/images/komik/fls3n-juara-2.jpg" alt="Dokumentasi Juara 2 FLS3N Komik Digital Provinsi Jawa Barat 2026" loading="lazy" />
+              <span class="comic-card-caption">
+                <strong>FLS3N Provinsi Jawa Barat 2026</strong>
+                <span>Piala &amp; Penghargaan Juara 2 Komik Digital</span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         E. CONTACT SECTION — NAVY MACOS WINDOW
+         ========================================================= -->
+    <section class="contact-section" id="contact" aria-labelledby="contactTitle">
+      <div class="container">
+        <div class="contact-macos-card reveal">
+          <div class="window-titlebar dark">
+            <div class="traffic-lights" aria-hidden="true">
+              <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+            </div>
+            <span class="window-label">new-message — Fatahillah Akbar</span>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info-col">
+              <span class="section-eyebrow light">Mari Berkolaborasi</span>
+              <h2 class="contact-title" id="contactTitle">Siap Membangun Produk Digital &amp; Karya Visual.</h2>
+              <p class="contact-desc">
+                Terbuka untuk peluang kolaborasi proyek Web Development, Mobile App (Flutter), UI/UX, maupun Desain Grafis &amp; Ilustrasi.
+              </p>
+
+              <div class="contact-direct-cards">
+                <a href="mailto:ifatfatahillah3@gmail.com" class="direct-pill">
+                  <span>Email</span>
+                  <strong>ifatfatahillah3@gmail.com</strong>
+                </a>
+                <a href="tel:082295721271" class="direct-pill">
+                  <span>Telepon / WhatsApp</span>
+                  <strong>0822-9572-1271</strong>
+                </a>
+              </div>
+            </div>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row">
+                <label for="senderName">Nama</label>
+                <input type="text" id="senderName" name="name" placeholder="Nama lengkap Anda" required />
+              </div>
+              <div class="form-row">
+                <label for="senderEmail">Email</label>
+                <input type="email" id="senderEmail" name="email" placeholder="nama@domain.com" required />
+              </div>
+              <div class="form-row">
+                <label for="senderMessage">Pesan</label>
+                <textarea id="senderMessage" name="message" rows="4" placeholder="Ceritakan proyek atau kolaborasi Anda..." required></textarea>
+              </div>
+              <button type="submit" class="btn-submit-cyan">Kirim Pesan</button>
+              <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>Fatahillah Akbar</strong> · SMK Assalaam Bandung (RPL)</span>
+      <span>Copyright &copy; 2026 · Personal Portfolio</span>
+    </div>
+  </footer>
+
+  <!-- Interactive macOS Modal for Project Details -->
+  <div class="modal-backdrop" id="projectModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="macos-window modal-window">
+      <div class="window-titlebar">
+        <div class="traffic-lights">
+          <button type="button" class="dot dot-red modal-close-dot" id="modalCloseDot" aria-label="Tutup jendela"></button>
+          <span class="dot dot-yellow" aria-hidden="true"></span>
+          <span class="dot dot-green" aria-hidden="true"></span>
+        </div>
+        <span class="window-label" id="modalFilename">project-detail.md</span>
+        <button type="button" class="modal-close-text" id="modalCloseBtn">Tutup</button>
+      </div>
+      <div class="modal-content">
+        <span class="project-cat" id="modalCategory"></span>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-desc" id="modalDesc"></p>
+        <ul class="modal-highlights" id="modalHighlights"></ul>
+        <div class="project-stack" id="modalStack"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-pill" id="toastPill" role="status" aria-live="polite"></div>
+
+  <!-- macOS Lightbox Modal for Comic & Award Photos -->
+  <div class="modal-backdrop" id="imageLightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="macos-window lightbox-window">
+      <div class="window-titlebar">
+        <div class="traffic-lights">
+          <button type="button" class="dot dot-red modal-close-dot" id="lightboxCloseDot" aria-label="Tutup galeri"></button>
+          <span class="dot dot-yellow" aria-hidden="true"></span>
+          <span class="dot dot-green" aria-hidden="true"></span>
+        </div>
+        <span class="window-label" id="lightboxTitle">preview.jpg</span>
+        <div class="lightbox-controls">
+          <button type="button" class="lightbox-nav-btn" id="lightboxPrev" aria-label="Foto sebelumnya">&larr;</button>
+          <button type="button" class="lightbox-nav-btn" id="lightboxNext" aria-label="Foto berikutnya">&rarr;</button>
+          <button type="button" class="modal-close-text" id="lightboxCloseBtn">Tutup</button>
+        </div>
+      </div>
+      <div class="lightbox-body">
+        <img src="" alt="" id="lightboxImg" class="lightbox-img" />
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
